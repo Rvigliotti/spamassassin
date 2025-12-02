@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  spamassassin:
+    build: .
+    container_name: spamassassin
+    restart: unless-stopped
+    #potentiellement inutile 
+    ports:
+      - "783:783"
+    volumes:
+      - ./spamassassin/config:/etc/spamassassin
+      - ./spamassassin/data:/var/lib/spamassassin
+      - ./spamassassin/logs:/var/log/spamassassin
+    

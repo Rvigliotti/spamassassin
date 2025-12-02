@@ -1,0 +1,110 @@
+Dec  2 09:17:02.144 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:02.144 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:02.144 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:02.787 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:02.787 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:02.787 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:03.471 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:03.471 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:03.471 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:04.350 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:04.350 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:04.350 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:05.706 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:05.706 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:05.706 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:08.049 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:08.049 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:08.049 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:12.038 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:12.038 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:12.038 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:18.963 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:18.963 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:18.963 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:32.276 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:32.276 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:32.276 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:17:58.386 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:17:58.386 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:17:58.386 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:18:50.065 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:18:50.065 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:18:50.065 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:19:50.606 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:19:50.606 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:19:50.606 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:20:51.188 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:20:51.188 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:20:51.188 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:21:51.697 [7] error: Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Dec  2 09:21:51.697 [7] error: Check that the necessary '.pre' files are in the config directory.
+Dec  2 09:21:51.697 [7] error: At a minimum, v320.pre loads the Check plugin which is required.
+Timeout::_run: check: no loaded plugin implements 'check_main': cannot scan!
+Check that the necessary '.pre' files are in the config directory.
+At a minimum, v320.pre loads the Check plugin which is required.
+Dec  2 09:21:56.596 [7] error: Can't locate Mail/SpamAssassin/CompiledRegexps/body_0.pm in @INC (you may need to install the Mail::SpamAssassin::CompiledRegexps::body_0 module) (@INC entries checked: /var/lib/spamassassin/compiled/5.040/4.000001 /var/lib/spamassassin/compiled/5.040/4.000001/auto /usr/share/perl5 /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at (eval 2070) line 1.
+Dec  2 09:21:56.596 [7] error: Can't locate Mail/SpamAssassin/CompiledRegexps/body_neg2000.pm in @INC (you may need to install the Mail::SpamAssassin::CompiledRegexps::body_neg2000 module) (@INC entries checked: /var/lib/spamassassin/compiled/5.040/4.000001 /var/lib/spamassassin/compiled/5.040/4.000001/auto /usr/share/perl5 /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at (eval 2071) line 1.
+Dec  2 09:21:57.032 [7] info: spamd: server started on IO::Socket::IP [0.0.0.0]:783 (running version 4.0.1)
+Dec  2 09:21:57.032 [7] info: spamd: server pid: 7
+Dec  2 09:21:57.034 [7] info: spamd: server successfully spawned child process, pid 10
+Dec  2 09:21:57.036 [7] info: spamd: server successfully spawned child process, pid 11
+Dec  2 09:21:57.039 [7] info: prefork: child states: IS
+Dec  2 09:21:57.039 [7] info: prefork: child states: II
+Dec  2 09:25:02.222 [7] error: Can't locate Mail/SpamAssassin/CompiledRegexps/body_0.pm in @INC (you may need to install the Mail::SpamAssassin::CompiledRegexps::body_0 module) (@INC entries checked: /var/lib/spamassassin/compiled/5.040/4.000001 /var/lib/spamassassin/compiled/5.040/4.000001/auto /usr/share/perl5 /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at (eval 2070) line 1.
+Dec  2 09:25:02.223 [7] error: Can't locate Mail/SpamAssassin/CompiledRegexps/body_neg2000.pm in @INC (you may need to install the Mail::SpamAssassin::CompiledRegexps::body_neg2000 module) (@INC entries checked: /var/lib/spamassassin/compiled/5.040/4.000001 /var/lib/spamassassin/compiled/5.040/4.000001/auto /usr/share/perl5 /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at (eval 2071) line 1.
+Dec  2 09:25:02.647 [7] info: spamd: server started on IO::Socket::IP [0.0.0.0]:783 (running version 4.0.1)
+Dec  2 09:25:02.648 [7] info: spamd: server pid: 7
+Dec  2 09:25:02.650 [7] info: spamd: server successfully spawned child process, pid 10
+Dec  2 09:25:02.652 [7] info: spamd: server successfully spawned child process, pid 11
+Dec  2 09:25:02.655 [7] info: prefork: child states: IS
+Dec  2 09:25:02.655 [7] info: prefork: child states: II
+Dec  2 09:28:30.260 [10] info: spamd: connection from localhost [127.0.0.1]:38616 to port 783, fd 4
+Dec  2 09:28:30.262 [10] info: spamd: processing message (unknown) for root:1000
+Dec  2 09:28:30.289 [10] info: spamd: identified spam (6.1/5.0) for root:1000 in 0.0 seconds, 88 bytes.
+Dec  2 09:28:30.289 [10] info: spamd: result: Y  6 - EMPTY_MESSAGE,MISSING_DATE,MISSING_FROM,MISSING_HEADERS,MISSING_MID,NO_HEADERS_MESSAGE,NO_RECEIVED,NO_RELAYS scantime=0.0,size=88,user=root,uid=1000,required_score=5.0,rhost=localhost,raddr=127.0.0.1,rport=38616,mid=(unknown),autolearn=no autolearn_force=no
+Dec  2 09:28:30.299 [7] info: prefork: child states: II
+Dec  2 09:29:30.258 [10] info: spamd: connection from localhost [127.0.0.1]:56022 to port 783, fd 4
+Dec  2 09:29:30.258 [10] info: spamd: processing message (unknown) for root:1000
+Dec  2 09:29:30.279 [10] info: spamd: identified spam (6.1/5.0) for root:1000 in 0.0 seconds, 88 bytes.
+Dec  2 09:29:30.279 [10] info: spamd: result: Y  6 - EMPTY_MESSAGE,MISSING_DATE,MISSING_FROM,MISSING_HEADERS,MISSING_MID,NO_HEADERS_MESSAGE,NO_RECEIVED,NO_RELAYS scantime=0.0,size=88,user=root,uid=1000,required_score=5.0,rhost=localhost,raddr=127.0.0.1,rport=56022,mid=(unknown),autolearn=no autolearn_force=no
+Dec  2 09:29:30.287 [7] info: prefork: child states: II
