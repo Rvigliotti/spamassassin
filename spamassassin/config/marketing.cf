@@ -1,0 +1,41 @@
+# --- REGLES D'ANALYSE MARKETING & COPYWRITING ---
+
+# 1. LES "STOP WORDS" (Mots déclencheurs de spam)
+body     MARKETING_GRATUIT   /\b(gratuit|100% gratuit|cadeau|offert)\b/i
+score    MARKETING_GRATUIT   1.5
+describe MARKETING_GRATUIT   Utilisation de mots "Gratuit/Cadeau" (Trigger word)
+
+body     MARKETING_ARGENT    /\b(gagner|argent|revenu|cash|euros|€)\b/i
+score    MARKETING_ARGENT    1.0
+describe MARKETING_ARGENT    Promesse de gain d'argent
+
+body     MARKETING_URGENCE   /\b(vite|urgent|immédiat|maintenant ou jamais|dernier jour|compte à rebours)\b/i
+score    MARKETING_URGENCE   1.0
+describe MARKETING_URGENCE   Création d'urgence artificielle
+
+# 2. LES MAUVAIS "CALL TO ACTION" (CTA)
+body     CTA_CLIQUEZ_ICI     /cliquez ici/i
+score    CTA_CLIQUEZ_ICI     2.0
+describe CTA_CLIQUEZ_ICI     "Cliquez ici" est mauvais pour l'accessibilité et le spam. Utilisez un verbe d'action.
+
+# 3. LA PONCTUATION EXCESSIVE
+body     STYLE_EXCLAMATION   /!!/
+score    STYLE_EXCLAMATION   0.5
+describe STYLE_EXCLAMATION   Utilisation de points d'exclamation multiples
+
+subject  STYLE_SUBJ_CAPS     /^[^a-z]*[A-Z]{3,}[^a-z]*$/
+score    STYLE_SUBJ_CAPS     2.0
+describe STYLE_SUBJ_CAPS     Sujet entièrement en MAJUSCULES
+
+# 4. STRUCTURE ET MISE EN FORME
+# Pénalise les ratios texte/image faibles (classique des newsletters full image)
+score    HTML_IMAGE_RATIO_02 2.5
+score    HTML_IMAGE_RATIO_04 1.5
+score    HTML_IMAGE_RATIO_06 0.5
+describe HTML_IMAGE_RATIO_02 Très peu de texte par rapport aux images
+
+# 5. GESTION DU DÉSABONNEMENT
+# On vérifie si "se désabonner" est écrit trop petit (tentative de dissimulation)
+rawbody  HTML_TINY_FONT      /font-size:\s*(0|1|2|3|4|5|6|7|8|9)px/i
+score    HTML_TINY_FONT      1.0
+describe HTML_TINY_FONT      Utilisation d'une police minuscule (<10px)
